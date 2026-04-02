@@ -57,6 +57,6 @@ else if (user === "789389") {
 }
 
 else{
-    alert("Error")
+    alert("not found")
 
 }
